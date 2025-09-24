@@ -20,10 +20,11 @@ function App() {
         const data = await response.json()
         console.log('Данные успешно загружены')
         
-        // Извлекаем треки из структуры {added_at, track}
+
+        
         const extractedTracks = data.map(item => item.track)
         
-        // Покажем структуру первого трека для отладки
+
         if (extractedTracks.length > 0) {
           console.log('Структура извлеченного трека:', extractedTracks[0])
           console.log('Ключи извлеченного трека:', Object.keys(extractedTracks[0]))

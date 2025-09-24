@@ -2,7 +2,7 @@ import React from 'react'
 import './TrackItem.css'
 
 function TrackItem({ track, number }) {
-  // Защита от undefined
+
   if (!track) {
     return (
       <li className="track-item">
@@ -16,7 +16,7 @@ function TrackItem({ track, number }) {
     )
   }
 
-  // Получаем данные из реальной структуры
+  
   const trackName = track.name || 'Без названия'
   const artists = track.artists ? track.artists.map(artist => artist.name).join(', ') : 'Неизвестный артист'
   const albumName = track.album?.name || 'Без альбома'

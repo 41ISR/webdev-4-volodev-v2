@@ -1,4 +1,3 @@
-// src/mockData.js
 export const mockTracks = [
   {
     id: "1",
